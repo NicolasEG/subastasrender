@@ -1,4 +1,4 @@
-+Flota · Subastas de transporte
+SubastArg · Subastas de transporte
 
 PARA MOSTRAR LA WEB
 Descomprimí toda la carpeta y abrí index.html. La demo permite explorar las seis unidades, ampliar las imágenes y hacer ofertas con un perfil de prueba. Las operaciones se guardan en ese navegador. En GitHub Pages la portada abre directamente en esta modalidad.
@@ -19,5 +19,5 @@ MESA DE SUBASTAS
 Acceso desde el pie > Administración. En GitHub Pages funciona con datos de ejemplo en el navegador. Para ofertas compartidas usar iniciar.cmd y el servidor Node incluido.
 Desde Administración > Configurar medios y anticipo, indicar el monto en pesos y el titular, CUIT y alias/CBU/CVU reales de cada medio. Una cuenta vacía desactiva el medio. El servidor nuevo arranca sin cuentas de cobro. Opcionalmente se puede inicializar con ANTICIPO_ARS, MP_DESTINO y MACRO_DESTINO.
 El comprador se inscribe por lote e informa la referencia de la transferencia. El operador revisa sus datos y coteja la transferencia con el movimiento real de la cuenta antes de acreditarla. Ambas aprobaciones son necesarias.
-WhatsApp asistido: el cliente habilitado genera un código para un importe exacto y lo envía al WhatsApp de Prado. El operador coteja el mensaje y registra el código recibido desde el panel. La prioridad corresponde a la aceptación del servidor, no a la hora del mensaje. Los códigos vencen al cambiar el importe, al cierre o al cabo de cinco minutos.
+WhatsApp asistido: el cliente habilitado genera un código para un importe exacto y lo envía al WhatsApp de SubastArg. El operador coteja el mensaje y registra el código recibido desde el panel. La prioridad corresponde a la aceptación del servidor, no a la hora del mensaje. Los códigos vencen al cambiar el importe, al cierre o al cabo de cinco minutos.
 Los nombres de los proveedores y sus iconos identifican los medios previstos. No hay integración bancaria automática. La matrícula, el mandato del vendedor, las condiciones aprobadas, honorarios y la información fiscal del responsable deberán completarse antes del primer remate vinculante.

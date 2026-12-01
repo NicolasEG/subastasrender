@@ -51,5 +51,5 @@ http.createServer(async(req,res)=>{
  const result=ops.handle(path.slice(5),d,user);if(result)return json(result);
  fail('Página inexistente',404)
  }catch(e){json({error:e.status?e.message:'No se pudo completar la operación.'},e.status||500)}
-}).listen(Number(process.env.PORT||3000),()=>console.log('+Flota disponible en http://localhost:'+(process.env.PORT||3000)));
+}).listen(Number(process.env.PORT||3000),()=>console.log('SubastArg disponible en http://localhost:'+(process.env.PORT||3000)));
 
